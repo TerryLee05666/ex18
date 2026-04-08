@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Page Assignment 1</title>
+    <style>
+        /* 基本頁面與背景設定 */
+        body {
+            font-family: "Times New Roman", Times, serif; /* 設定為圖片中的襯線字體 */
+            background-color: #f8f9fa; /* 淺灰色背景，凸顯中間的白色卡片 */
+            padding: 50px;
+        }
+
+        /* 模擬圖片中帶有陰影的白色區塊 */
+        .card-container {
+            background-color: white;
+            padding: 30px 40px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /* 大範圍且明顯的陰影效果 */
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Heading 1 樣式 */
+        h1 {
+            font-size: 36px;
+            margin-top: 0;
+            display: inline-block; /* 讓上邊框寬度只包覆文字範圍 */
+            border-top: 4px solid black; /* 頂部的黑色粗線條 */
+            padding-top: 5px; /* 讓線條和文字稍微拉開距離 */
+            text-shadow: 2px 2px 3px lightpink; /* 粉紅色的文字陰影 */
+        }
+
+        /* Heading 2 樣式 */
+        h2 {
+            font-size: 28px;
+            font-style: italic; /* 斜體字 */
+            margin-top: 20px;
+            margin-bottom: 40px;
+            padding: 5px 10px;
+            /* 組合使用 border 與 outline 達成內黑外黃的雙層邊框效果 */
+            border: 1px solid black; 
+            outline: 3px solid #d4d400; /* 深黃色/橄欖綠色外框 */
+        }
+
+        /* Heading 3 樣式 */
+        h3 {
+            font-size: 24px;
+            text-align: right; /* 靠右對齊 */
+            text-decoration: underline; /* 加底線 */
+            text-decoration-thickness: 2px; /* 稍微加粗底線以符合圖片感覺 */
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        <h1>This is heading 1</h1>
+        <h2>This is heading 2</h2>
+        <h3>This is heading 3</h3>
+    </div>
+
+</body>
+</html>
